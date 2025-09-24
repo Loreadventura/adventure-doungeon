@@ -1,0 +1,21 @@
+body {
+  font-family: 'Cinzel', serif;
+  background: url('https://www.transparenttextures.com/patterns/aged-paper.png');
+}
+
+h1, h4 {
+  font-family: 'MedievalSharp', cursive;
+}
+
+.medieval-card {
+  border: 3px solid gold;
+  border-radius: 12px;
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  transition: transform 0.2s;
+}
+
+.medieval-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px gold;
+}
